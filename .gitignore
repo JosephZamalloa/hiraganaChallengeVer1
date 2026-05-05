@@ -1,0 +1,19 @@
+*.iml
+.gradle
+/local.properties
+/.idea
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+
+# Compiled files
+app/build/
+
+# Images not part of the project
+*.jpg
+*.jpeg
+*.png
+!app/src/main/res/**/*.png
